@@ -1,0 +1,162 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "nama": "Adidas"
+    },
+    {
+      "id": "2",
+      "nama": "New Balance"
+    },
+    {
+      "id": "3",
+      "nama": "Puma"
+    },
+    {
+      "id": "4",
+      "nama": "Nike"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "kode": "AD001",
+      "nama": "Adidas Samba OG Cloud White Black",
+      "harga": 1849000,
+      "gambar": "adidas-samba-og-cloud-white-black-1.jpg",
+      "brand": "Adidas",
+      "categoryId": 1,
+      "gender": "Pria",
+      "sizes": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "stock": 3
+    },
+    {
+      "id": "2",
+      "kode": "NB001",
+      "nama": "New Balance 530 White Silver Navy",
+      "harga": 1799000,
+      "gambar": "new-balance-530-white-silver-navy-1.jpg",
+      "brand": "New Balance",
+      "categoryId": 2,
+      "gender": "Wanita",
+      "sizes": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "stock": 7
+    },
+    {
+      "id": "3",
+      "kode": "NB002",
+      "nama": "New Balance 530 Ivory Cream",
+      "harga": 2299000,
+      "gambar": "new-balance-530-ivory-cream-1.jpg",
+      "brand": "New Balance",
+      "categoryId": 2,
+      "gender": "Pria",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "stock": 4
+    },
+    {
+      "id": "4",
+      "kode": "PM003",
+      "nama": "Puma Speedcat OG Red White",
+      "harga": 2199000,
+      "gambar": "puma-speedcat-og-red-white-1.jpg",
+      "brand": "Puma",
+      "categoryId": 3,
+      "gender": "Pria",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "stock": 9
+    },
+    {
+      "id": "5",
+      "kode": "NB003",
+      "nama": "New Balance 550 white Green",
+      "harga": 1899000,
+      "gambar": "new-balance-550-white-green-1.jpg",
+      "brand": "New Balance",
+      "categoryId": 2,
+      "gender": "Pria",
+      "sizes": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "stock": 3
+    },
+    {
+      "id": "6",
+      "kode": "NK001",
+      "nama": "Puma Deviate Nitro",
+      "harga": 2499000,
+      "gambar": "nike-p6000-black-black-white-swoosh-1.jpg",
+      "brand": "Nike",
+      "categoryId": 4,
+      "gender": "Wanita",
+      "sizes": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "stock": 6
+    },
+    {
+      "id": "7",
+      "kode": "PM001",
+      "nama": "Puma Speedcat Og Black White",
+      "harga": 2699000,
+      "gambar": "puma-speedcat-og-black-white-1.jpg",
+      "brand": "Puma",
+      "categoryId": 3,
+      "gender": "Pria",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "stock": 4
+    },
+    {
+      "id": "8",
+      "kode": "PM002",
+      "nama": "New Balance Fresh Foam X",
+      "harga": 2299000,
+      "gambar": "puma-speedcat-og-pink-white-suede-1.jpg",
+      "brand": "Puma",
+      "categoryId": 3,
+      "gender": "Wanita",
+      "sizes": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "stock": 8
+    }
+  ],
+  "keranjangs": [],
+  "pesanans": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
